@@ -275,5 +275,6 @@ MIT License.
 ## Contact / Author
 
 akovani — feel free to open an issue or a PR with corrections or improvements.
+
 Pascall — feel free to open an issue or a PR with corrections or improvements.
 
